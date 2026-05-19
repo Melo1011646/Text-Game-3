@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Main Game">
+      <UniqueIdentifier>{9159140d-75e6-4972-8c58-428fa31ec27b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Func">
+      <UniqueIdentifier>{f7a90e5b-9570-496a-b8ba-db11eb154248}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\FuncH">
+      <UniqueIdentifier>{a5fd23e1-d980-46e1-86cd-bc31dcc426b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Main Game\Menu%27s">
+      <UniqueIdentifier>{fe706aa4-3b23-4cbd-aea2-e4057e4d17c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Main Game\Session">
+      <UniqueIdentifier>{8553b3c3-ea1e-42c1-a1c3-86942d649137}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\MainGameH">
+      <UniqueIdentifier>{c0e0d231-3d21-49e3-ad63-44b959ad7889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\MainGameH\Menu%27sH">
+      <UniqueIdentifier>{a9d528db-9a99-4caf-9064-e6b3df3967e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\PawnH">
+      <UniqueIdentifier>{83c10713-4b32-4a43-85a8-ca891e74c640}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\PawnH\PlayerH">
+      <UniqueIdentifier>{fbfa4b97-2ea7-4e8b-9d59-d65f787fcc5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\PawnH\PlayerH\JobH">
+      <UniqueIdentifier>{9573a2a6-4d55-42d6-990e-dea3bff6fb9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\PawnH\EnemyH">
+      <UniqueIdentifier>{59f5ea3c-bc01-4f46-ad70-31b84329f10f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Pawn">
+      <UniqueIdentifier>{5282236a-bec8-4001-b87b-49d0cf6c916e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Pawn\Player">
+      <UniqueIdentifier>{47dab6df-0a48-4341-aaad-b5adccb7853c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Pawn\Player\Job">
+      <UniqueIdentifier>{91fc79d3-30a4-49cd-a998-842bf3f53b1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Pawn\Enemy">
+      <UniqueIdentifier>{6dd2b831-3068-4857-9a51-dddb76dd8c95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\MainGameH\SessionH">
+      <UniqueIdentifier>{3ce9b1bf-ba0d-4278-8132-8a74ef62a02c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Item">
+      <UniqueIdentifier>{5fe2a734-0596-4053-b0cb-2cb52367b645}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Item">
+      <UniqueIdentifier>{3f590400-3fc0-4785-9996-8f5d861b394c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Item\PotionH">
+      <UniqueIdentifier>{1f1eba47-b5bd-47d1-80cd-2de1dadf588f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Item\Potion">
+      <UniqueIdentifier>{7dd0b99b-e0df-4a66-8228-34669320bb76}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Tool.cpp">
+      <Filter>Source Files\Func</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files\Main Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Text.cpp">
+      <Filter>Source Files\Func</Filter>
+    </ClCompile>
+    <ClCompile Include="MainMenu.cpp">
+      <Filter>Source Files\Main Game\Menu%27s</Filter>
+    </ClCompile>
+    <ClCompile Include="Slot.cpp">
+      <Filter>Source Files\Func</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Source Files\Pawn\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Warrior.cpp">
+      <Filter>Source Files\Pawn\Player\Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Paladin.cpp">
+      <Filter>Source Files\Pawn\Player\Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Magician.cpp">
+      <Filter>Source Files\Pawn\Player\Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Archer.cpp">
+      <Filter>Source Files\Pawn\Player\Job</Filter>
+    </ClCompile>
+    <ClCompile Include="Stats.cpp">
+      <Filter>Source Files\Func</Filter>
+    </ClCompile>
+    <ClCompile Include="Tutorial.cpp">
+      <Filter>Source Files\Main Game\Session</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>Source Files\Pawn\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyFactory.cpp">
+      <Filter>Source Files\Pawn\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Battle.cpp">
+      <Filter>Source Files\Main Game\Session</Filter>
+    </ClCompile>
+    <ClCompile Include="BattleMenu.cpp">
+      <Filter>Source Files\Main Game\Menu%27s</Filter>
+    </ClCompile>
+    <ClCompile Include="BattleTool.cpp">
+      <Filter>Source Files\Func</Filter>
+    </ClCompile>
+    <ClCompile Include="StartGame.cpp">
+      <Filter>Source Files\Main Game\Menu%27s</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source Files\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemFactory.cpp">
+      <Filter>Source Files\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="AlchemyWorkshop.cpp">
+      <Filter>Source Files\Item\Potion</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Text.h">
+      <Filter>Header Files\FuncH</Filter>
+    </ClInclude>
+    <ClInclude Include="Tool.h">
+      <Filter>Header Files\FuncH</Filter>
+    </ClInclude>
+    <ClInclude Include="MainMenu.h">
+      <Filter>Header Files\MainGameH\Menu%27sH</Filter>
+    </ClInclude>
+    <ClInclude Include="Slot.h">
+      <Filter>Header Files\FuncH</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Header Files\PawnH\PlayerH</Filter>
+    </ClInclude>
+    <ClInclude Include="Warrior.h">
+      <Filter>Header Files\PawnH\PlayerH\JobH</Filter>
+    </ClInclude>
+    <ClInclude Include="Paladin.h">
+      <Filter>Header Files\PawnH\PlayerH\JobH</Filter>
+    </ClInclude>
+    <ClInclude Include="Magician.h">
+      <Filter>Header Files\PawnH\PlayerH\JobH</Filter>
+    </ClInclude>
+    <ClInclude Include="Archer.h">
+      <Filter>Header Files\PawnH\PlayerH\JobH</Filter>
+    </ClInclude>
+    <ClInclude Include="Stats.h">
+      <Filter>Header Files\FuncH</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Header Files\PawnH\EnemyH</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyFactory.h">
+      <Filter>Header Files\PawnH\EnemyH</Filter>
+    </ClInclude>
+    <ClInclude Include="Tutorial.h">
+      <Filter>Header Files\MainGameH\SessionH</Filter>
+    </ClInclude>
+    <ClInclude Include="StartGame.h">
+      <Filter>Header Files\MainGameH</Filter>
+    </ClInclude>
+    <ClInclude Include="Battle.h">
+      <Filter>Header Files\MainGameH\SessionH</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleTool.h">
+      <Filter>Header Files\FuncH</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleMenu.h">
+      <Filter>Header Files\MainGameH\Menu%27sH</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="PotionRecipe.h">
+      <Filter>Header Files\Item\PotionH</Filter>
+    </ClInclude>
+    <ClInclude Include="AlchemyWorkshop.h">
+      <Filter>Header Files\Item\PotionH</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemFactory.h">
+      <Filter>Header Files\Item</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
